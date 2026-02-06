@@ -1,0 +1,11 @@
+TTS
+fastapi
+uvicorn
+soundfile
+python-multipart
+fastapi
+torch
+torchaudio
+transformers==4.36.2
+
+

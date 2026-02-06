@@ -1,0 +1,6 @@
+.venv
+.idea
+logs
+output
+__pycache__
+*.pyc
